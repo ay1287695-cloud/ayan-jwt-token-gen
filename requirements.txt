@@ -1,5 +1,0 @@
-Flask
-flask-cors
-httpx
-pycryptodome
-protobuf>=4.25.0
